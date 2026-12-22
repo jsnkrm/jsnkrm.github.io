@@ -77,7 +77,7 @@ a:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:2p
 <section id="experience">
   <div class="wrap">
     <h2>Experience</h2>
-    <p class="sub">Building my own AI products today, backend engineer before that. Full details on <a href="https://www.linkedin.com/in/jsnkrm">LinkedIn</a>.</p>
+    <p class="sub">Building my own AI products today, backend engineer before that. Full details on <a target="_blank" rel="noopener" href="https://www.linkedin.com/in/jsnkrm">LinkedIn</a>.</p>
     <ul class="exp" id="exp"></ul>
   </div>
 </section>
@@ -87,9 +87,9 @@ a:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:2p
     <h2>Contact</h2>
     <p class="sub">Open to product manager roles in the EU, the Middle East and India.</p>
     <div class="links">
-      <a href="https://www.linkedin.com/in/jsnkrm">LinkedIn</a>
-      <a href="https://github.com/jsnkrm">GitHub</a>
-      <a href="mailto:m.jsnkr@gmail.com">m.jsnkr@gmail.com</a>
+      <a target="_blank" rel="noopener" href="https://www.linkedin.com/in/jsnkrm">LinkedIn</a>
+      <a target="_blank" rel="noopener" href="https://github.com/jsnkrm">GitHub</a>
+      <a target="_blank" rel="noopener" href="mailto:m.jsnkr@gmail.com">m.jsnkr@gmail.com</a>
     </div>
   </div>
 </footer>
@@ -138,7 +138,7 @@ a:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:2p
         <p>${esc(p.body)}</p>
         <div class="kpi">${p.kpis.map(([k, v]) => `<span>${esc(k)}: ${v}</span>`).join("")}</div>
         <ul class="tags">${p.tags.map(t => `<li>${esc(t)}</li>`).join("")}</ul>
-        <div class="links">${p.links.map(([t, u]) => `<a href="${esc(u)}">${esc(t)} ↗</a>`).join("")}</div>
+        <div class="links">${p.links.map(([t, u]) => `<a target="_blank" rel="noopener" href="${esc(u)}">${esc(t)} ↗</a>`).join("")}</div>
       </div>
     </article>`).join("");
 
