@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jay Manalaya portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@700;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#120d0b);--ink:light-dark(#111111,#f3efec);--mute:light-dark(#5c5c5c,#a9a19c);--line:light-dark(#e6e6e6,#2b2320);--acc:#ff4a1c;--card:light-dark(#fafafa,#1a1412)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+header{padding-block:clamp(40px,7vw,88px) clamp(28px,4vw,48px);border-bottom:1px solid var(--line)}
+.top{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;align-items:baseline;margin-bottom:clamp(32px,6vw,72px)}
+.top b{font-weight:600}
+nav{display:flex;flex-wrap:wrap;gap:4px 20px}
+nav a,.links a{text-decoration:none;font-weight:500;padding-block:10px;display:inline-block}
+nav a:hover,.links a:hover{color:var(--acc)}
+h1{font:800 clamp(44px,9vw,96px)/0.95 "Sofia Sans Condensed","Arial Narrow",sans-serif;margin:0 0 20px;letter-spacing:-0.01em}
+.lede{font-size:clamp(18px,2.2vw,21px);max-width:40ch;margin:0;color:var(--ink)}
+.lede span{color:var(--mute)}
+h2{font:800 clamp(28px,4vw,40px)/1.05 "Sofia Sans Condensed","Arial Narrow",sans-serif;margin:0 0 8px}
+section{padding-block:clamp(36px,5vw,64px);border-bottom:1px solid var(--line)}
+.sub{color:var(--mute);margin:0 0 28px}
+.proj{margin-top:24px;display:grid;grid-template-columns:minmax(0,1fr);gap:0}
+.p{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:8px 32px;padding-block:28px;border-top:1px solid var(--line)}
+.p:first-child{border-top:0;padding-top:4px}
+.meta{color:var(--mute);font-size:14px}
+.meta strong{display:block;color:var(--ink);font:800 26px/1.1 "Sofia Sans Condensed","Arial Narrow",sans-serif;margin-bottom:6px}
+.p h3{font-size:19px;line-height:1.35;margin:0 0 8px;font-weight:600}
+.p p{margin:0 0 12px;max-width:66ch}
+.kpi{display:flex;flex-wrap:wrap;gap:6px 24px;margin:4px 0 14px;font-size:15px}
+.kpi span b{color:var(--acc);font-weight:600}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px;padding:0;list-style:none}
+.tags li{font-size:13px;color:var(--mute);border:1px solid var(--line);border-radius:999px;padding:2px 10px}
+.links{display:flex;flex-wrap:wrap;gap:0 22px}
+.links a{color:var(--acc);font-weight:600}
+.note{font-size:13px;color:var(--mute);margin-top:4px}
+.exp{list-style:none;margin:0;padding:0}
+.exp li{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:4px 32px;padding-block:14px;border-top:1px solid var(--line)}
+.exp li:first-child{border-top:0}
+.exp .when{color:var(--mute);font-size:15px}
+.exp b{font-weight:600}
+.exp span{color:var(--mute)}
+footer{padding-block:clamp(36px,5vw,64px)}
+footer .links a{font-size:18px}
+a:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:2px}
+@media(max-width:640px){.p,.exp li{grid-template-columns:minmax(0,1fr)}.meta strong{font-size:24px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="top"><b>Product manager · Milan/Bangalore</b>
+      <nav aria-label="Sections"><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+    </div>
+    <h1>Jay</h1>
+    <p class="lede">Engineer turned product manager. <span>Each project below starts from a real user problem, picks one metric that shows whether it works, and ships as a working product.</span></p>
+  </div>
+</header>
+
+<section id="projects">
+  <div class="wrap">
+    <h2>Projects</h2>
+    <div class="proj" id="list"></div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <p class="sub">Building my own AI products today, backend engineer before that. Full details on <a href="https://www.linkedin.com/in/jsnkrm">LinkedIn</a>.</p>
+    <ul class="exp" id="exp"></ul>
+  </div>
+</section>
+
+<footer id="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <p class="sub">Open to product manager roles in the EU, the Middle East and India.</p>
+    <div class="links">
+      <a href="https://www.linkedin.com/in/jsnkrm">LinkedIn</a>
+      <a href="https://github.com/jsnkrm">GitHub</a>
+      <a href="mailto:m.jsnkr@gmail.com">m.jsnkr@gmail.com</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+{
+  // To add a project, put a new entry at the top of this list.
+  const projects = [
+    {
+      name: "PayLater Radar",
+      when: "Dec 2026 · Fintech, UAE",
+      title: "One calendar for every pay-later plan, with a warning before payday",
+      body: "Tabby, Tamara and Postpay each show only their own instalments, and since July 2026 these plans appear on UAE credit reports. PayLater Radar reads receipt emails into one calendar, flags payments that land before payday and shows what a new purchase adds to the coming weeks. No bank login needed.",
+      kpis: [["North star", "on-time instalment rate"], ["Guardrail", "no nudges to borrow more"]],
+      tags: ["PRD", "Market and competitor research", "Kano and impact vs effort", "Working app"],
+      links: [["Product requirements", "https://claude.ai/artifact/1jjPmossWmh5kHE6UqpqC7"], ["Live app", "https://claude.ai/artifact/3ZUZtLGv2231dqr1uyAVrt"]]
+    },
+    {
+      name: "Settle Up",
+      when: "Dec 2026 · Consumer payments",
+      title: "Shared expenses for flatmates, with reminders that learn when each person pays",
+      body: "Fixed reminders get ignored and nobody wants to chase a friend. Settle Up nets every shared cost into one balance per pair, then sends each reminder at the time that flatmate has paid fastest before, and stops after three.",
+      kpis: [["North star", "balances settled within 7 days"], ["Simulated result", "<b>81% → 96%</b> vs a fixed rule"]],
+      tags: ["Closed-loop product", "Adaptive reminders", "Metrics dashboard", "Working app"],
+      links: [["Case study", "https://claude.ai/artifact/T5b7M54bC7wmSVHwbbEix7"], ["Live app", "https://claude.ai/artifact/PaB2XzVSqnLBZkhuEXF56g"]]
+    }
+  ];
+
+  const experience = [
+    ["Jan 2026 – now", "Builder, moving into AI product management", "Independent side projects, from problem and PRD to working product"],
+    ["Jun – Dec 2025", "Product and strategy consultant, MBA project", "Alipay+, cross-border payments, Milan"],
+    ["2024 – 2025", "MBA, Finance and Private Investment", "SDA Bocconi School of Management, Milan"],
+    ["Aug – Dec 2023", "Consultant, client project in cancer care AI", "Blue Chapter Consulting Programme, Bangalore"],
+    ["Jul 2022 – Jul 2023", "Product engineer", "Medibuddy, health insurance tech, Bangalore"],
+    ["Jun 2019 – Jul 2022", "Software development engineer", "SAP SuccessFactors, Bangalore"],
+    ["2015 – 2019", "B.Tech, Computer Science", "NIT Calicut"]
+  ];
+
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+  document.getElementById("list").innerHTML = projects.map(p => `
+    <article class="p">
+      <div class="meta"><strong>${esc(p.name)}</strong>${esc(p.when)}</div>
+      <div>
+        <h3>${esc(p.title)}</h3>
+        <p>${esc(p.body)}</p>
+        <div class="kpi">${p.kpis.map(([k, v]) => `<span>${esc(k)}: ${v}</span>`).join("")}</div>
+        <ul class="tags">${p.tags.map(t => `<li>${esc(t)}</li>`).join("")}</ul>
+        <div class="links">${p.links.map(([t, u]) => `<a href="${esc(u)}">${esc(t)} ↗</a>`).join("")}</div>
+      </div>
+    </article>`).join("");
+
+  document.getElementById("exp").innerHTML = experience.map(([w, r, o]) =>
+    `<li><div class="when">${esc(w)}</div><div><b>${esc(r)}</b><br><span>${esc(o)}</span></div></li>`).join("");
+}
+</script>
+</body>
+</html>
